@@ -431,13 +431,13 @@ class _MyHomePageState extends State<MyHomePage> {
                   DefaultToolItem.eraser(),
                 ],
               ),
-              // const Padding(
-              //   padding: EdgeInsets.all(8.0),
-              //   child: SelectableText(
-              //     'https://github.com/fluttercandies/flutter_drawing_board',
-              //     style: TextStyle(fontSize: 10, color: Colors.white),
-              //   ),
-              // ),
+              const Padding(
+                padding: EdgeInsets.all(8.0),
+                child: SelectableText(
+                  'https://github.com/saurabh-app/canvas_drawing_board',
+                  style: TextStyle(fontSize: 10, color: Colors.white),
+                ),
+              ),
             ],
           ),
         ),
